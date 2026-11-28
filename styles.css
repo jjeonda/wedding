@@ -1270,5 +1270,13 @@ a {
 }
 
 .story {
-  padding-top: var(--spacing-lg);      /* 6rem → 2.5rem */
+  padding-top: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+}
+
+.story__photo-item img,
+.story__photo-item:hover img {
+  aspect-ratio: auto;
+  height: auto;
+  object-fit: contain;
 }
