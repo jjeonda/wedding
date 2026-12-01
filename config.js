@@ -46,7 +46,7 @@ const CONFIG = {
 
   // ── 인사말 ──
   greeting: {
-    title: "We Are Married",
+    title: "We're Getting Married",
     content: "저희 두사람,\n 부부가 되었습니다.\n\n \
               많은 분들을 모시고 기쁜 소식을 전하고 싶었지만,\n 가족 예식으로\n 조용히 새로운 시작을 하려 합니다.\n\n \
               직접 인사드리지 못하는 아쉬움,\n 너그러운 마음으로 이해해 주시고\n 저희의 앞날을 축복해 주세요."
